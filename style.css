@@ -1,0 +1,119 @@
+body {
+  font-family: Roboto, sans-serif;
+  background-image: url("backgorund.jpeg");
+  background-size: cover;
+  color: #e6edf3;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+
+}
+h1, h2, h3 {
+  font-family: 'Oswald', sans-serif; 
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+ 
+.controls {
+  margin: 20px 0;
+}
+
+.api-info {
+  color: #bcd3e8;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.mood-buttons {
+  margin: 15px 0;
+}
+
+.mood-buttons button,
+.watchlist-btn {
+  background:linear-gradient(45deg,#ff4b2b,#ff416c);
+  color:#fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.mood-buttons button:hover,
+.watchlist-btn:hover {
+  transform: sacle(1.1);
+  box-shadow: 0 0 15px rgba(255,65,108,0.7);
+}
+
+.message {
+  font-size: 18px;
+  margin: 20px;
+}
+
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.movie-card {
+  background: #161b22;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.movie-card h3 {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.movie-card p {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+.add-btn {
+  margin-top: 8px;
+  padding: 6px 10px;
+  background-color: #006bb3;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.add-btn:hover {
+  background-color: #007acc;
+}
+
+.loader {
+  font-size: 16px;
+  margin-top: 20px;
+}
+h1 {
+  font-size: 42px;
+  color: #ffde59; 
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+h2 {
+  font-size: 20px;
+  color: #e6edf3;
+  font-weight: 400;
+}

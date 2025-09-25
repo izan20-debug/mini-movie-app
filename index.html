@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap" 
+  rel="stylesheet">
+
+  <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Movie Recommendation App - Discover Movies by Mood</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="controls">
+    <div class="tools">
+      <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent mb-6">
+              Mini Movie
+            </h1>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8">
+              Recommendation App
+            </h2>
+      <div class="api-info">API TMDB</div>
+      <div class="mood-buttons">
+        <button onclick="fetchMoviesByMood('happy')">😊 Happy</button>
+        <button onclick="fetchMoviesByMood('sad')">😢 Sad</button>
+        <button onclick="fetchMoviesByMood('romantic')">💕 Romantic</button>
+        <button onclick="fetchMoviesByMood('thriller')">😱 Thriller</button>
+        <button onclick="fetchMoviesByMood('action')">🔥 Action</button>
+      </div>
+      <button class="watchlist-btn" onclick="showWatchlist()">📌 View Watchlist</button>
+    </div>          
+  </main>
+
+  <section id="contentArea">
+    <div id="info" class="message">
+      Select a mood to get movie recommendations.
+    </div>
+    <div id="movies" class="movies" style="display:none;"></div>
+    <div id="loader" class="loader" style="display:none;">Loading...</div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
